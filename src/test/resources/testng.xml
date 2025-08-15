@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="E-Commerce Website QA Automation Suite">
+    <listeners>
+        <listener class-name="com.ecommerce.qa.listeners.TestListener"/>
+    </listeners>
+    <test name="E-Commerce Functional Tests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.ecommerce.qa.tests.LoginTest"/>
+            <class name="com.ecommerce.qa.tests.ProductSearchTest"/>
+            <class name="com.ecommerce.qa.tests.AddToCartCheckoutTest"/>
+        </classes>
+    </test>
+</suite>

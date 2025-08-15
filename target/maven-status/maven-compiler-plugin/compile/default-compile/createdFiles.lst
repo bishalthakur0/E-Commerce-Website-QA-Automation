@@ -1,0 +1,12 @@
+com\ecommerce\qa\pages\ProductSearchPage.class
+com\ecommerce\qa\pages\LoginPage.class
+com\ecommerce\qa\pages\OrderConfirmationPage.class
+com\ecommerce\qa\pages\ProductDetailsPage.class
+com\ecommerce\qa\util\TestUtil.class
+com\ecommerce\qa\pages\OrderSummaryPage.class
+com\ecommerce\qa\pages\AddressPage.class
+com\ecommerce\qa\pages\ShippingPage.class
+com\ecommerce\qa\pages\PaymentPage.class
+com\ecommerce\qa\listeners\TestListener.class
+com\ecommerce\qa\pages\HomePage.class
+com\ecommerce\qa\base\BaseTest.class

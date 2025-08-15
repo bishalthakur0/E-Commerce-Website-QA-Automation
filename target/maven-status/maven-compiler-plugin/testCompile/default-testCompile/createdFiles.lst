@@ -1,0 +1,3 @@
+com\ecommerce\qa\tests\AddToCartCheckoutTest.class
+com\ecommerce\qa\tests\LoginTest.class
+com\ecommerce\qa\tests\ProductSearchTest.class
